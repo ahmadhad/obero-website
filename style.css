@@ -1,0 +1,197 @@
+/* start header  */
+.header {
+  background-color: #000;
+  z-index: 3;
+}
+.buy-button {
+  display: block;
+  width: fit-content;
+  padding: 10px 15px;
+  color: #fff;
+  border: 2px solid #f1a31a;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+.buy-button:hover {
+  color: #fff;
+  background-color: #f1a31a;
+  border: 2px solid #f1a31a;
+}
+/* end header  */
+
+/* start landing  */
+.landing {
+  position: relative;
+  height: calc(100vh - 100px);
+  background-image: url("./images/landing.webp");
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+}
+.landing::before {
+  background-color: #212121;
+  bottom: 0;
+  content: "";
+  left: 0;
+  opacity: 0.7;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 0;
+}
+
+.landing .container .text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  margin: 0;
+  text-align: center;
+}
+.landing .container .text h2 {
+  font-size: 50px;
+}
+.landing .container .text h3 {
+  margin-top: 20px;
+}
+.landing .container .text a {
+  margin-top: 20px;
+  display: block;
+  padding: 10px 15px;
+  width: fit-content;
+  border-radius: 50px;
+  border: 2px solid #f1a31a;
+  color: #fff;
+  transition: 0.3s;
+  background-color: transparent;
+  margin: 20px auto;
+}
+.landing .container .text a:hover {
+  color: #fff;
+  background-color: #f1a31a;
+  border-color: #f1a31a;
+}
+
+/* end landing  */
+
+/* start mycards section  */
+.mycards {
+  padding-top: 100px;
+  background-color: #f6f6f6;
+  padding-bottom: 100px;
+}
+.mycard {
+  border-radius: 10px;
+  box-shadow: 0px 0px 0px #ff0000;
+  position: relative;
+  text-align: center;
+  transition: 0.3s;
+  z-index: 9999999;
+}
+.mycard::after {
+  content: "";
+  width: 95%;
+  height: 70%;
+  top: 0;
+  left: 9px;
+  position: absolute;
+  background-color: transparent;
+  z-index: 0;
+}
+.mycard:hover::after {
+  background-color: #f1a31a8a;
+}
+.mycard a img {
+  max-width: 100%;
+}
+.mycard a i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  color: #fff;
+  font-size: 30px;
+  background-color: transparent;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(-50%, -50%);
+  border: 1px solid #fff;
+  opacity: 0;
+  transition: 0.3s;
+  z-index: 2;
+}
+.mycard a i:hover {
+  color: #f1a31a;
+  background-color: #fff;
+  border-color: #fff;
+}
+.mycard a {
+  transition: 0.3s;
+  position: relative;
+}
+.mycard a:hover i {
+  opacity: 1;
+}
+.mycard h4 {
+  padding: 30px 0;
+  margin: 30px auto;
+}
+.mycard h4 a {
+  text-decoration: none;
+  color: #000;
+  display: block;
+  transition: 0.3s;
+}
+.mycard h4 a:hover {
+  color: #f1a31a;
+}
+/* end mycards section  */
+/* start features  */
+.features {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.features h2 {
+  font-size: 30px;
+  font-weight: bold;
+}
+.featnormal {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.featnormal i {
+  color: #f1a31a;
+  font-size: 80px;
+  margin-right: 20px;
+}
+/* end features  */
+/* start footer  */
+.footer {
+  padding: 50px 0px;
+  background-color: #000;
+  color: #fff;
+}
+.raw {
+  text-align: center;
+}
+.raw a {
+  background-color: transparent;
+  border: 1px solid #f1a31a;
+  color: #f1a31a;
+  display: block;
+  width: fit-content;
+  cursor: pointer;
+  border-radius: 50px;
+  padding: 10px 15px;
+  margin-left: 400px;
+}
+.raw p {
+  font-size: 30px;
+}
+/* end footer  */
